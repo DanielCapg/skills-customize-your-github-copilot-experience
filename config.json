@@ -72,6 +72,30 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "personal-club-website",
+      "title": "Personal Club Website",
+      "description": "Build a responsive school club website with HTML, CSS, and an interactive event filter",
+      "path": "assignments/personal-club-website",
+      "dueDate": "2026-12-11",
+      "attachments": [
+        {
+          "name": "Starter HTML",
+          "file": "index.html",
+          "type": "html"
+        },
+        {
+          "name": "Starter CSS",
+          "file": "styles.css",
+          "type": "css"
+        },
+        {
+          "name": "Starter JavaScript",
+          "file": "script.js",
+          "type": "javascript"
+        }
+      ]
     }
   ]
 }
